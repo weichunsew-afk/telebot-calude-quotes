@@ -1,5 +1,5 @@
 {
-  "day": 160,
+  "day": 161,
   "last_update_id": 207640512,
   "acknowledged": false,
   "seen_quote_ids": [
@@ -27,8 +27,9 @@
     36,
     15,
     1,
-    6
+    6,
+    32
   ],
-  "last_message_id": 320,
+  "last_message_id": 322,
   "last_chat_id": "223481056"
 }
